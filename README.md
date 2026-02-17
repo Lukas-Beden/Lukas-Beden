@@ -1,4 +1,4 @@
-## Hi there 👋
+https://lukas-beden.github.io
 
 <!--
 **Lukas-Beden/Lukas-Beden** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
